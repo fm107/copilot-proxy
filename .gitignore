@@ -1,0 +1,18 @@
+# Node and dependency directories
+node_modules/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs and runtime data
+logs/
+*.log
+
+# Build output
+dist/
+coverage/
+
+# OS-specific
+.DS_Store
